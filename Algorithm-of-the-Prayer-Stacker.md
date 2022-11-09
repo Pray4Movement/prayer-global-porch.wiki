@@ -1,3 +1,5 @@
+This is the logic flow for the algorithm to produce the list of randomized/personalized prayers and facts. 
+
 ```mermaid
 graph TD;
     A[Location grid ID]-->B;
